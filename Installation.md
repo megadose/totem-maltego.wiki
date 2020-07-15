@@ -8,6 +8,7 @@ Welcome to the totem-maltego wiki installation!
 ![](https://raw.githubusercontent.com/megadose/totem-maltego/master/install-pictures/2.png)
 ![](https://raw.githubusercontent.com/megadose/totem-maltego/master/install-pictures/3.png)
 # Second install the transforms
+![](https://raw.githubusercontent.com/megadose/holehe-maltego/master/installation-image/5.png)
 ![](https://raw.githubusercontent.com/megadose/totem-maltego/master/install-pictures/4.png)
 ![](https://raw.githubusercontent.com/megadose/totem-maltego/master/install-pictures/5.png)
 ![](https://raw.githubusercontent.com/megadose/totem-maltego/master/install-pictures/6.png)
