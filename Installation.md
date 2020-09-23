@@ -16,4 +16,3 @@ Welcome to the totem-maltego wiki installation!
 ![](https://raw.githubusercontent.com/megadose/totem-maltego/master/install-pictures/8.png)
 ![](https://raw.githubusercontent.com/megadose/totem-maltego/master/install-pictures/9.png)
 # Enjoy
-[![HD Demo](https://i.giphy.com/media/RLtpgYFjdX5QjLFik2/source.gif)](https://github.com/megadose/gif-demo/raw/master/opti.mp4)
